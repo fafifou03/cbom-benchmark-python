@@ -1,0 +1,6 @@
+from common import bridge, check, changed, get_random_bytes, message, reject
+
+
+def run():
+    selected = "HQC-128"
+    check(bridge.bridge_kem((selected).encode("ascii")) == 1)
