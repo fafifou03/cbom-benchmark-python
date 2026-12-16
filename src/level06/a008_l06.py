@@ -1,6 +1,7 @@
+from common import changed, message, reject
 from Crypto.PublicKey import ECC
 from Crypto.Signature import eddsa
-from common import bridge, check, changed, get_random_bytes, message, reject
+
 from level06.a008_l06_source import selected
 
 

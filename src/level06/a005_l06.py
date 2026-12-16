@@ -1,7 +1,8 @@
+from common import changed, message, reject
 from Crypto.PublicKey import ECC
 from Crypto.Hash import SHA256
 from Crypto.Signature import DSS
-from common import bridge, check, changed, get_random_bytes, message, reject
+
 from level06.a005_l06_source import selected
 
 

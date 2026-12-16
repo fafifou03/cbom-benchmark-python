@@ -1,6 +1,7 @@
+from common import check, get_random_bytes, message
 from Crypto.Cipher import AES
 from Crypto.Util.Padding import pad, unpad
-from common import bridge, check, changed, get_random_bytes, message, reject
+
 from level06.a001_l06_source import selected
 
 

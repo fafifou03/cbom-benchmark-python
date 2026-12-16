@@ -1,5 +1,6 @@
+from common import check, message
 import hashlib
-from common import bridge, check, changed, get_random_bytes, message, reject
+
 from level06.a010_l06_source import selected
 
 

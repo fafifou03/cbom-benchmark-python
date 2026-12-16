@@ -1,5 +1,6 @@
+from common import check, get_random_bytes, message
 from Crypto.Cipher import ARC4
-from common import bridge, check, changed, get_random_bytes, message, reject
+
 from level06.a025_l06_source import selected
 
 

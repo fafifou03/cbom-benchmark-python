@@ -1,5 +1,5 @@
-from Crypto.Hash import RIPEMD160
-from common import bridge, check, changed, get_random_bytes, message, reject
+from common import check, message
+
 from level06.a020_l06_source import selected
 
 

@@ -1,7 +1,8 @@
+from common import changed, message, reject
 from Crypto.PublicKey import RSA
 from Crypto.Hash import SHA256
 from Crypto.Signature import pss
-from common import bridge, check, changed, get_random_bytes, message, reject
+
 from level06.a004_l06_source import selected
 
 

@@ -1,5 +1,6 @@
+from common import check, changed, get_random_bytes, message
 import hmac
-from common import bridge, check, changed, get_random_bytes, message, reject
+
 from level06.a011_l06_source import selected
 
 

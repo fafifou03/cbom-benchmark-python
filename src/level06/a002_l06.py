@@ -1,5 +1,6 @@
+from common import check, get_random_bytes, message, reject
 from Crypto.Cipher import AES
-from common import bridge, check, changed, get_random_bytes, message, reject
+
 from level06.a002_l06_source import selected
 
 
