@@ -1,6 +1,6 @@
+from common import check, get_random_bytes, message
 from Crypto.Cipher import AES
 from Crypto.Util.Padding import pad, unpad
-from common import bridge, check, changed, get_random_bytes, message, reject
 
 
 def apply(selected):

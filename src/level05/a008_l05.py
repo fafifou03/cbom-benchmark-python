@@ -1,6 +1,6 @@
+from common import changed, message, reject
 from Crypto.PublicKey import ECC
 from Crypto.Signature import eddsa
-from common import bridge, check, changed, get_random_bytes, message, reject
 
 
 def apply(selected):
