@@ -1,0 +1,10 @@
+import hmac
+from common import bridge, check, changed, get_random_bytes, message, reject
+from level06.a011_l06_source import selected
+
+
+def run():
+    key = get_random_bytes(32)
+    mac = hmac.new(key, message, selected).digest()
+    check(hmac.compare_digest(mac, hmac.new(key, message, selected).digest()))
+    check(not hmac.compare_digest(mac, hmac.new(key, changed, selected).digest()))

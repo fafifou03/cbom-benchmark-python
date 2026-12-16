@@ -1,0 +1,1 @@
+selected = "SLH_DSA_PURE_SHA2_128S"

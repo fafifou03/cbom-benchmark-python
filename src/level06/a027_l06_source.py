@@ -1,0 +1,1 @@
+selected = "sha1"
