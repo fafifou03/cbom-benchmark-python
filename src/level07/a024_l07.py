@@ -1,6 +1,7 @@
+from common import check, get_random_bytes, message
 from Crypto.Cipher import DES3
 from Crypto.Util.Padding import pad, unpad
-from common import bridge, check, changed, get_random_bytes, message, reject
+
 from pathlib import Path
 
 
