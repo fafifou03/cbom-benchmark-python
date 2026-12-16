@@ -1,7 +1,7 @@
+from common import check, message
 from Crypto.PublicKey import RSA
 from Crypto.Hash import SHA256
 from Crypto.Cipher import PKCS1_OAEP
-from common import bridge, check, changed, get_random_bytes, message, reject
 
 
 def run():

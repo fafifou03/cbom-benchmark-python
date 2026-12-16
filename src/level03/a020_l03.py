@@ -1,12 +1,11 @@
-from Crypto.Hash import RIPEMD160
-from common import bridge, check, changed, get_random_bytes, message, reject
+from common import check, message
 
 
 def run():
-    import Crypto.Hash as hashes
+    from importlib import import_module
 
     family = "RIPEMD"
-    selected = getattr(hashes, family + str(160))
+    selected = import_module("Crypto.Hash." + family + str(160))
     check(
         (selected).new(message).hexdigest()
         == "8eb208f7e05d987a9b044a8e98c6b087f15a0bfc"

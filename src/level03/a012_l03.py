@@ -1,5 +1,5 @@
+from common import check, get_random_bytes, message, reject
 from Crypto.Cipher import ChaCha20_Poly1305
-from common import bridge, check, changed, get_random_bytes, message, reject
 
 
 def run():
